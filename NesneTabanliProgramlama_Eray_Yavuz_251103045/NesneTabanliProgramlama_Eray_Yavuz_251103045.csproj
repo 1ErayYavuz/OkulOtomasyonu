@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8BA65CC4-36F1-4443-A005-51A0F1CF82C2}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>NesneTabanliProgramlama_Eray_Yavuz_251103045</RootNamespace>
+    <AssemblyName>NesneTabanliProgramlama_Eray_Yavuz_251103045</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\AdminPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminPanel.Designer.cs">
+      <DependentUpon>AdminPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\DersIslemleri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\DersIslemleri.Designer.cs">
+      <DependentUpon>DersIslemleri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\KullaniciYonetimi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\KullaniciYonetimi.Designer.cs">
+      <DependentUpon>KullaniciYonetimi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\OgrenciKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\OgrenciKayit.Designer.cs">
+      <DependentUpon>OgrenciKayit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\OgretmenKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\OgretmenKayit.Designer.cs">
+      <DependentUpon>OgretmenKayit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Interfaces\IBilgiGoster.cs" />
+    <Compile Include="Interfaces\IGelismisIslemler.cs" />
+    <Compile Include="Interfaces\ITemelBilgi.cs" />
+    <Compile Include="Interfaces\IVeriIslemleri.cs" />
+    <Compile Include="IstatistikYonetici.cs" />
+    <Compile Include="KullaniciOturumu.cs" />
+    <Compile Include="Models\Kisi.cs" />
+    <Compile Include="Models\Ogrenci.cs" />
+    <Compile Include="Models\Ogretmen.cs" />
+    <Compile Include="OgrenciForm\OgrenciDersP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OgrenciForm\OgrenciDersP.Designer.cs">
+      <DependentUpon>OgrenciDersP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OgrenciForm\OgrenciNot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OgrenciForm\OgrenciNot.Designer.cs">
+      <DependentUpon>OgrenciNot.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OgrenciForm\OgrenciPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OgrenciForm\OgrenciPanel.Designer.cs">
+      <DependentUpon>OgrenciPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OgrenciForm\OgrenciProfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OgrenciForm\OgrenciProfil.Designer.cs">
+      <DependentUpon>OgrenciProfil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OgretmenForm\OgretmenDersIslemler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OgretmenForm\OgretmenDersIslemler.Designer.cs">
+      <DependentUpon>OgretmenDersIslemler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OgretmenForm\OgretmenNotIslemleri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OgretmenForm\OgretmenNotIslemleri.Designer.cs">
+      <DependentUpon>OgretmenNotIslemleri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OgretmenForm\OgretmenOgrnList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OgretmenForm\OgretmenOgrnList.Designer.cs">
+      <DependentUpon>OgretmenOgrnList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OgretmenForm\OgretmenPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OgretmenForm\OgretmenPanel.Designer.cs">
+      <DependentUpon>OgretmenPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OgretmenForm\OgretmenProfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OgretmenForm\OgretmenProfil.Designer.cs">
+      <DependentUpon>OgretmenProfil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Veri.cs" />
+    <EmbeddedResource Include="Admin\AdminPanel.resx">
+      <DependentUpon>AdminPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\DersIslemleri.resx">
+      <DependentUpon>DersIslemleri.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\KullaniciYonetimi.resx">
+      <DependentUpon>KullaniciYonetimi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\OgrenciKayit.resx">
+      <DependentUpon>OgrenciKayit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\OgretmenKayit.resx">
+      <DependentUpon>OgretmenKayit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OgrenciForm\OgrenciDersP.resx">
+      <DependentUpon>OgrenciDersP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OgrenciForm\OgrenciNot.resx">
+      <DependentUpon>OgrenciNot.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OgrenciForm\OgrenciPanel.resx">
+      <DependentUpon>OgrenciPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OgrenciForm\OgrenciProfil.resx">
+      <DependentUpon>OgrenciProfil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OgretmenForm\OgretmenDersIslemler.resx">
+      <DependentUpon>OgretmenDersIslemler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OgretmenForm\OgretmenNotIslemleri.resx">
+      <DependentUpon>OgretmenNotIslemleri.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OgretmenForm\OgretmenOgrnList.resx">
+      <DependentUpon>OgretmenOgrnList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OgretmenForm\OgretmenPanel.resx">
+      <DependentUpon>OgretmenPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OgretmenForm\OgretmenProfil.resx">
+      <DependentUpon>OgretmenProfil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\duzce_uni-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="icons\ogrenci.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="icons\ogretmen.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="icons\ders.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="icons\ortalama.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
